@@ -19,3 +19,22 @@ Normalmente todas las fases y muchas tareas terminan en la generación de uno o 
 -  Pruebas.
 -  Validación.
 -  Mantenimiento y evolución. 
+
+##  Definición de necesidades.
+
+La idea de desarrollar este proyecto surge cuando el cliente reconoce una necesidad en el desarrollo de su trabajo diario, con los medios con los que cuenta actualmente. En esta fase se trata de remplazar el sistema existente por otro.
+
+El cliente es arquitecto y tiene que desplazarse a obras donde tiene que recoger información sobre clientes y trabajos a realizar. Actualmente recoge esta información en formato analógico(papel) con la consecuente limitación de interactuar con esos datos de manera digital. A posteriori tiene que volver a introducir esos datos al sistema informático una vez regresa a la oficina, con una pérdida de tiempo importante.
+La necesidad consiste en poder introducir la información en el sistema digital en la propia obra, aunque no haya cobertura, para una vez llegue a la oficina tenga la información disponible en el sistema informático.
+
+![arquitecta_con_tablet](Imagenes/young-businesswoman-with-tablet-pc-at-construction-site-picture-id512474166.jpg)
+
+##  Análisis.
+
+En esta fase intentaremos captar del cliente, que quiere que haga la aplicación, carácteristicas extras y restricciones a satisfacer. En esta fase se debe incluir una especificación funcional y un analisis estructurado que contiene los requriminetos para el nuevo sistema, los cuales el usuario debe leer, analizar y señalar lo que quiere.
+
+
+
+Referencias:
+
+[http://moseda.blogspot.com.es/2012/10/introduccion-ciclo-de-vida.html](http://moseda.blogspot.com.es/2012/10/introduccion-ciclo-de-vida.html)
