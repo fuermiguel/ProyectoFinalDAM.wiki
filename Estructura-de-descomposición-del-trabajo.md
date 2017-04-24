@@ -33,9 +33,25 @@ La necesidad consiste en poder introducir la información en el sistema digital 
 
 En esta fase intentaremos captar del cliente, que quiere que haga la aplicación, carácteristicas extras y restricciones a satisfacer. En esta fase se debe incluir una especificación funcional y un análisis estructurado que contiene los requerimientos para el nuevo sistema, los cuales el usuario debe leer, analizar y señalar lo que quiere.
 
-### Análisis funcional.
+### Análisis requisitos funcional
 
-### Análisis estructural.
+Qué funciones tendrá que realizar la aplicación. Qué respuesta dará la aplicación ante todas las entradas. Cómo se comportará la aplicación en situaciones inesperadas.
+
+-  Introducir datos en un dispositivo movil utilizando plantillas predefinidas(Tablet, movil).
+-  Poder usar la aplicación offline. 
+-  Sincronizar datos con un servidor para tenerlos online.
+-  Generarse un informe con los datos almacenados en el servidor.
+-  Este informe se genera vía web, para acceder a él desde diversos dispositivos.
+
+### Análisis requisitos no funcionales
+
+-  Utilizar software libre.
+-  Disponibilidad offline.
+-  Extensibilidad. Posibilidad de ser ampliado en un futuro.
+-  Escalabilidad. Posibilidad de multiusuario en un futuro.
+-  Seguridad. Validación de usuario.
+-  Usabilidad. Facil de usar debido al entorno de trabajo( de pie en zona de obras)
+
 
 ##  Diseño.
 
@@ -44,10 +60,11 @@ En esta fase se definirá la organización de las etápas anteriores de forma ad
 ##  Codificación.
 
 Es la fase de programación o escritura de código. Lo que se produce en el diseño se lleva a código.
+Hay que elegir el lenguaje de codificación.
 
 ##  Prueba.
 
-En esta etapa se planea el diseño de casos de prueba.
+En esta etapa se planea el diseño de casos de prueba, para detectar errores y depurarlos.
 
 ##  Validación.
 
