@@ -4,5 +4,5 @@
 
  APP DE GESTIÓN DE OFICINA TÉCNICA
 
-![portada](Imagenes\ingenieriaredu.jpg)
+![portada](Imagenes/ingenieriaredu.jpg)
 
