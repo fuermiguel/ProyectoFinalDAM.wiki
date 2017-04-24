@@ -2,7 +2,7 @@
 
 El diagrama de Gantt es una herramienta gráfica cuyo objetivo es exponer el tiempo de dedicación previsto para diferentes tareas o actividades a lo largo de un tiempo total determinado. A pesar de esto, el diagrama de Gantt no indica las relaciones existentes entre actividades.
 
-![cronograma](Imagenes/cronograma.PNG)
+![cronograma](Imagenes\cronograma.PNG)
 
 ##  EDT
 
