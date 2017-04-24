@@ -10,6 +10,8 @@ Normalmente todas las fases y muchas tareas terminan en la generación de uno o 
 
 ##  Etapas de un proyecto
 
+![ciclos_de_vida](https://github.com/fuermiguel/ProyectoFinalDAM.wiki.git/Imagenes/ciclo_de_vida.png)
+
 -  Definición de necesidades.
 -  Análisis.
 -  Diseño.
