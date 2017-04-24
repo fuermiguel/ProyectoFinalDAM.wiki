@@ -3,8 +3,7 @@
 
 
  APP DE GESTIÓN DE OFICINA TÉCNICA
-
-![prueba](Imagenes/cronograma.PNG)
+[Imagenes/cronograma.PNG](d)
 
 
 
