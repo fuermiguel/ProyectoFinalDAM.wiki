@@ -31,7 +31,33 @@ La necesidad consiste en poder introducir la información en el sistema digital 
 
 ##  Análisis.
 
-En esta fase intentaremos captar del cliente, que quiere que haga la aplicación, carácteristicas extras y restricciones a satisfacer. En esta fase se debe incluir una especificación funcional y un analisis estructurado que contiene los requriminetos para el nuevo sistema, los cuales el usuario debe leer, analizar y señalar lo que quiere.
+En esta fase intentaremos captar del cliente, que quiere que haga la aplicación, carácteristicas extras y restricciones a satisfacer. En esta fase se debe incluir una especificación funcional y un análisis estructurado que contiene los requerimientos para el nuevo sistema, los cuales el usuario debe leer, analizar y señalar lo que quiere.
+
+### Análisis funcional.
+
+### Análisis estructural.
+
+##  Diseño.
+
+En esta fase se definirá la organización de las etápas anteriores de forma adecuada para la ejecución. Incluye la realización de diagramas de estructura, explicaciones del programa, etc..(Diseño preliminar). Posteriormente se lleva a cabo un diseño detallado donde se describen las especificaciones de los módulos.
+
+##  Codificación.
+
+Es la fase de programación o escritura de código. Lo que se produce en el diseño se lleva a código.
+
+##  Prueba.
+
+En esta etapa se planea el diseño de casos de prueba.
+
+##  Validación.
+
+En esta etapa se valida lo que se desarrolló en la etapa de pruebas.Además debe cumplir con los requerimientos estipulados por el cliente.
+
+##  Mantenimiento y evolución.
+
+En esta etapa se hace el mantenimiento correspondiente al sistema y mejoras de procesos para su correcto funcionamiento.
+
+
 
 
 
