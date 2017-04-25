@@ -16,6 +16,6 @@ Empezaremos por ver cuales son los objetivos que queremos alcanzar y luego pasar
 La descomposición pasará por identificar las fases de nuestro proyecto y a su vez estas fases se descompondrán en tareas. También tendremos que marcar unos puntos (hitos) de control que nos permiten saber si el proyecto va de acuerdo a lo previsto.
 Normalmente todas las fases y muchas tareas terminan en la generación de uno o varios documentos. A estos se les llama **entregables**. En los proyectos informáticos se suele asocias los hitos a la consecución de un entregable.
 
-![edt](Imagenes/edt1.png)
+![edt](Imagenes/edt1.PNG)
 
 
