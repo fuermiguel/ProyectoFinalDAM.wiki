@@ -2,4 +2,4 @@
 
 Nos basamos en el siguiente documento.
 
-[ArcEspecificacionesTecnicas.pdf](Archivos/EspecificacionesTecnicas.pdf)
+[EspecificacionesTecnicas.pdf](Archivos/EspecificacionesTecnicas.pdf)
