@@ -1,5 +1,5 @@
 
-![gradle](Imagenes/android-build-gradle.png)
+![gradle](Imagenes/gradle.png)
 
 Se excluyen ciertos archivos para evitar conflictos.
 
@@ -10,6 +10,7 @@ Se excluyen ciertos archivos para evitar conflictos.
         exclude 'META-INF/LICENSE'
         exclude 'META-INF/NOTICE'
     }
+
 
 Añadimos las dependencias de la base de datos:
 
