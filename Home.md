@@ -6,7 +6,7 @@ Servirá como entrega y presentación de proyecto.
 
 Nombre del proyecto: APP DE GESTIÓN DE OFICINA TÉCNICA 
 
-![logo](fuermiguel/ProyectoFinalDAM/Imagenes/logo.png)
+![logo](https://github.com/fuermiguel/ProyectoFinalDAM/wiki/Imagenes/logo.png)
 
 En los dispositivos móviles se utiliza una versión de Couchbase reducida, llamada Couchbase Lite. El nombre no debe llevarnos a confusión, podemos utilizar las típicas operaciones CRUD (Create, Read, Update y Delete), pero también ejecutar operaciones sobre Vistas e Índices. Incluso ejecutar operaciones MapReduce, lo que nos da toda la potencia de una base de datos en la palma de nuestra mano.
 
