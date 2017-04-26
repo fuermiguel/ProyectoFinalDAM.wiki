@@ -1,6 +1,5 @@
 ## Configuración de Gradle
 
-
 ![gradle](Imagenes/android-build-gradle.png)
 
 Se excluyen ciertos archivos para evitar conflictos.
