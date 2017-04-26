@@ -1,6 +1,6 @@
 ##  Gradle android
 
-![gradle](Imagenes/android-build-gradle.png)
+![gradle1](Imagenes/android-build-gradle1.png)
 
 Se excluyen ciertos archivos para evitar conflictos.
 
