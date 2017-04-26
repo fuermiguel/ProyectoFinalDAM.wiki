@@ -8,7 +8,7 @@ Nos basamos en el siguiente documento.
 
 El ejemplo que vamos a modelar es el siguiente:
 
-![Modelo Entidad/Relacion](Imagenes/EntidadRelacion.PNG)
+![Entidad/Relacion](Imagenes/EntidadRelacion.PNG)
 
 Tenemos un **Cliente** con sus atributos que puede contratar uno o más proyectos con sus propios atributos y que por último se genera una factura con sus propios atributos. Este sería el punto iicial que puede expandirse en cualquier momento sin tener que suponer un problema (escalable).
 
