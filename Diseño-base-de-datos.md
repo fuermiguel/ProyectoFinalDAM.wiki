@@ -8,7 +8,7 @@ Nos basamos en el siguiente documento.
 
 El ejemplo que vamos a modelar es el siguiente:
 
-![Modelo Entidad/Relacion](https://github.com/fuermiguel/Imagenes/blob/master/EntidadRelacion.PNG)
+![Modelo Entidad/Relacion](Imagenes/EntidadRelacion.PNG)
 
 Tenemos un **Cliente** con sus atributos que puede contratar uno o más proyectos con sus propios atributos y que por último se genera una factura con sus propios atributos. Este sería el punto iicial que puede expandirse en cualquier momento sin tener que suponer un problema (escalable).
 
@@ -24,7 +24,7 @@ Cliente:
 
 Proyecto:
 
-![jsonProyecto](https://github.com/fuermiguel/Imagenes/blob/master/jsonProyecto.PNG)
+![jsonProyecto](Imagenes/jsonProyecto.PNG)
 
 **Nota**: Usamos propiedad "type" para almacenar el tipo de entidad en cada documento.
 Formato para tiempo será el ISO-8601 format(YYYY-MM-DDThh:mm:ssZ)
