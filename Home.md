@@ -14,7 +14,7 @@ A esto hay que sumarle que, en todo momento, el usuario va a tener una copia de 
 
 Para conseguir sincronizar los datos, Couchbase se apoya en Sync Gateway, otro de sus productos, un componente que está en constante comunicación entre los diferentes dispositivos y el servidor Couchbase Server del cual debe obtener la información.
 
-![arquitectura Couchbase](https://github.com/fuermiguel/Imagenes/blob/master/couchbase-mobile.jpg)
+![arquitectura Couchbase](https://github.com/fuermiguel/ProyectoFinalDAM/wiki/Imagenes/couchbase-mobile.jpg)
 
 La manera en la que la sincronización se lleva a cabo es mediante reglas sobre canales y autorización sobre los documentos. De este modo, conseguimos reducir la transferencia de información dado que cada dispositivo tiene la información que necesita. Por otro lado, e igualmente importante, se asegura que la información que se sincroniza le pertenece a dicho dispositivo y sólo a ese.
 
