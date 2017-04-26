@@ -1,9 +1,7 @@
 ## Tabla de contenidos
 
-* **[[Base de datos]]**
-* **[[Fragments]]**
-* **[[ListView personalizados]]**
-* **[[Preferencias]]**
-* **[[Drawable]]**
-* **[[Aceso a los datos de una aplicación en el dispositivo físico]]**
-* **[[RecyclerView]]**
+* **[[01-Fases de desarrollo del software]]**
+* **[[02-Planificación]]**
+* **[[03-Modelado de base de datos]]**
+* **[[04-]]**
+
