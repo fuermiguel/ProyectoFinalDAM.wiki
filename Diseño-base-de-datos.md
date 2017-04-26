@@ -53,7 +53,7 @@ Nuestros archivos Json quedarían de la siguiente manera:
 
 Proyecto:
 
-![jsonProyecto](Imagenes/proyecto.PNG)
+![jsonProyecto](Imagenes/proyecto.png)
 
 Factura:
 
