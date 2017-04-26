@@ -2,6 +2,6 @@
 
 * **[[Fases de desarrollo del software]]**
 * **[[Planificación]]**
-* **[[Modelado de base de datos]]**
+* **[[Modelado de la base de datos]]**
 * **[[]]**
 
