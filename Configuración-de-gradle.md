@@ -1,7 +1,7 @@
 ## Configuración de Gradle
 
 
-![gradle](http://static.couchbaseinc.hosting.ca.onehippo.com/images/mobile/1.4/20170330-182359/android-build-gradle.png)
+![gradle](Imagenes/android-build-gradle.png)
 
 Se excluyen ciertos archivos para evitar conflictos.
 
