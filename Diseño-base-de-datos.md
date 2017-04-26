@@ -49,15 +49,12 @@ Hay escenarios donde el enfoque de documentos incrustados no es ideal, incluyend
 
 En nuestro proyecto podemos elegir el **enfoque de documento inscrustado** para la mejora de rendimiento de la aplicación, ya que no tenemos muchas entidades relacionadas y solo vamos a tener un usuario.
 
-Nuestros archivos Json quedarían de la siguiente manera:
+Nuestro archivo Json quedaría de la siguiente manera:
 
 Proyecto:
 
 ![jsonProyecto](Imagenes/proyecto.png)
 
-Factura:
-
-![jsonFactura](https://github.com/fuermiguel/Imagenes/blob/master/factura01.PNG)
 
 ##  archivos adjuntos
 
