@@ -4,7 +4,7 @@ Este wiki servirá de guía en el proyecto final de ciclo DAM.
 Se irá añadiendo la documentación según se vaya generando.
 Servirá como entrega y presentación de proyecto.
 
-![logo1](https://github.com/fuermiguel/ProyectoFinalDAM/wiki/Imagenes/logo1.png)
+![logo](https://github.com/fuermiguel/ProyectoFinalDAM/wiki/Imagenes/app1.jpg)
 
 Esta apliación se basa sobe todo en la base de datos Couchbase Lite, llamada Couchbase Lite. El nombre no debe llevarnos a confusión, podemos utilizar las típicas operaciones CRUD (Create, Read, Update y Delete), pero también ejecutar operaciones sobre Vistas e Índices. Incluso ejecutar operaciones MapReduce, lo que nos da toda la potencia de una base de datos en la palma de nuestra mano.
 
