@@ -1,4 +1,3 @@
-## Configuración de Gradle
 
 ![gradle](Imagenes/android-build-gradle.png)
 
