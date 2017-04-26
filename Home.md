@@ -6,9 +6,7 @@ Servirá como entrega y presentación de proyecto.
 
 Nombre del proyecto: APP DE GESTIÓN DE OFICINA TÉCNICA 
 
-Bienvenido a mi primer contacto con la base de datos **CouchBase**.
-
-![CouchBase_image](https://upload.wikimedia.org/wikipedia/commons/6/67/Couchbase%2C_Inc._official_logo.png)
+![app](Imagenes/app.jpg)
 
 En los dispositivos móviles se utiliza una versión de Couchbase reducida, llamada Couchbase Lite. El nombre no debe llevarnos a confusión, podemos utilizar las típicas operaciones CRUD (Create, Read, Update y Delete), pero también ejecutar operaciones sobre Vistas e Índices. Incluso ejecutar operaciones MapReduce, lo que nos da toda la potencia de una base de datos en la palma de nuestra mano.
 
