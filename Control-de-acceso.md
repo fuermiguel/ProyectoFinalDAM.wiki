@@ -3,13 +3,13 @@
 Utilizaremos el framework security para el control de acceso a los datos.
 Las reglas de seguridad son usadas para determinar quien tiene acceso de lectura y escritura a la base de datos. Estas reglas están en el servidor y en el Sync Gateway, siendo consultadas todas las veces que se accede a la base de datos.
 
-Para nuestra aplicación los controles de acceso serán los siguientes:(Solo u usuario)
+Para nuestra aplicación los controles de acceso serán los siguientes:(Solo un usuario)
 
 - Un tipo de usuario con lectura y escritura
 
 ## Enrutamiento
 
-Sync Gateway proporciona la posibilidad de asignar documentos a algo que llamamos canales. Controla la asignación de documentos a los canales a través de la función de sincronización. 
+Sync Gateway proporciona la posibilidad de asignar documentos a algo que llama channels. Controla la asignación de documentos a los canales a través de la función de sincronización. (Funcion sync)
 Se añade el objeto al canal de la siguiente manera:
 
     =>chanel("entidad.id")
