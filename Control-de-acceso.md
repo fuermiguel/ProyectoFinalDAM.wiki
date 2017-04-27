@@ -10,6 +10,7 @@ Para nuestra aplicación los controles de acceso serán los siguientes:(Solo un 
 ## Enrutamiento
 
 Sync Gateway proporciona la posibilidad de asignar documentos a algo que llama channels. Controla la asignación de documentos a los canales a través de la función de sincronización. (Funcion sync)
+
 Se añade el objeto al canal de la siguiente manera:
 
 
