@@ -1,7 +1,7 @@
 ##  Control de acceso a los documentos
 
 Utilizaremos el framework security para el control de acceso a los datos.
-Las reglas de seguridad son usadas para determinar quien tiene acceso de lectura y escritura a la base de datos. Estas reglas están en el servidor y en el Sync Gateway, siendo consultadas todas las veces que se accede a la base de datos.
+Las reglas de seguridad son usadas para determinar quien tiene acceso de lectura y escritura a la base de datos. **Estas reglas están en el servidor y en el Sync Gateway**, siendo consultadas todas las veces que se accede a la base de datos.
 
 Para nuestra aplicación los controles de acceso serán los siguientes:(Solo un usuario)
 
