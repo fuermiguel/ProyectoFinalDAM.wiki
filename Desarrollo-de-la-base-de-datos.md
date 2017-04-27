@@ -22,6 +22,8 @@ Lo que hace, básicamente, es mantener un objeto de una clase vivo durante todo 
 
 En matemáticas, un singleton es una secuencia de un solo elemento o un conjunto unitario, es decir, con un solo miembro en el conjunto. Y esa es la función básica de una clase de tipo singleton, que solo produce un único objeto: siempre el mismo objeto.
 
+![singleton](Imagenes/singleton.png)
+
 Referencias:
 [https://applecoding.com/guias/patrones-diseno-software-singleton](https://applecoding.com/guias/patrones-diseno-software-singleton)
 
