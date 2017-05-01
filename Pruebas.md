@@ -28,14 +28,22 @@ Deberiamos escribir nuestra clase de test unitario o integración como una clase
 
 Un método de test comienza con la notación <em>@Test</em> y conteniendo el código que verifica una soloa funcionalidad en el componente que queremos testar. Otras notaciones son:
 
--  @Before: La usamos cuando queremos especificar que un bloñque de código contiene operaciones de setup del test.El test llama a este bloque de código antes de cada test.
+-  @Before: La usamos cuando queremos especificar que un bloque de código contiene operaciones de setup del test.El test llama a este bloque de código antes de cada test.
 -  @After: Esta anotación especifica un bloque de código que contiene operaciones de desmontaje de prueba. La clase de prueba llama a este bloque de código después de cada método de prueba. Puede definir múltiples operaciones @After en su código de prueba. Utilice esta anotación para liberar recursos de la memoria.
--  @Rule:
--  @BeforeClass:
--  @AfterClass:
--  @Test(timeout=):
+-  @Test: Utilizar esta anotación para marcar un método de prueba. Una sola clase de prueba puede contener varios métodos de prueba, cada uno prefijado con esta anotación.
+-  @Rule:Reglas que nos permiten flexibilidad para añadir o redefinir el comportamiento de cada método del test, es una forma de reusar código. 
+-  @BeforeClass:Utilizar esta anotación para especificar métodos estáticos para que cada clase de prueba invoque una sola vez. Esta etapa de prueba es útil para operaciones pesadas como la conexión a una base de datos..
+-  @AfterClass:Utilice esta anotación para especificar métodos estáticos para que la clase de prueba invoque sólo después de ejecutar todas las pruebas de la clase. Este paso de prueba es útil para liberar cualquier recurso asignado en el bloque @BeforeClass.Utilice esta anotación para especificar métodos estáticos para que la clase de prueba invoque sólo después de ejecutar todas las pruebas de la clase. Este paso de prueba es útil para liberar cualquier recurso asignado en el bloque @BeforeClass.
+-  @Test(timeout=):Algunas anotaciones admiten la posibilidad de pasar elementos en los que puede establecer valores. Por ejemplo, puede especificar un período de tiempo de espera para la prueba. Si la prueba comienza pero no se completa dentro del período de tiempo de espera especificado, automáticamente falla. Debe especificar el período de tiempo de espera en milisegundos, por ejemplo: @Test (timeout = 5000).
 
-Usar la clase Assert de Junit para verificar si los resultados de las pruebas son los deseados.
+##  Android Testing Support Library
+
+LA librería **Android Testing Support** nos proporciona un conjunto de APIs que nos permite construir rapidamente un codigo de test ejecutable para las apps, incluyendo JUnit4 y test funcionales de IU. La biblioteca incluye las siguientes API basadas en instrumentación que son útiles cuando se desea automatizar las pruebas:
+
+-  **AndroidJUnitRunner**:ejecutor de pruebas compatibles con JUnit 4 para Android. 
+-  **Espresso**:Un marco de pruebas de IU; Adecuado para pruebas de interfaz de usuario funcional dentro de una aplicación.
+-  **UI Automator**:Un marco de pruebas de interfaz de usuario adecuado para pruebas de interfaz de usuario entre aplicaciones múltiples entre el sistema y las aplicaciones instaladas.
+
 
  
 
