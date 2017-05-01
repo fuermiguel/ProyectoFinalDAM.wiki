@@ -25,7 +25,7 @@ Debido a que las pruebas instrumentadas se compilan en un APK (por separado del 
     // Required for instrumented tests
     androidTestCompile 'com.android.support:support-annotations:24.0.0'
     androidTestCompile 'com.android.support.test:runner:0.5'
- }
+    }
 
 
 ## APIs TEST
