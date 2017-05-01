@@ -18,7 +18,7 @@ Estas pruebas se ejecutan en u dispositivo o emulador hardware. Recomendado para
 
 Debido a que las pruebas instrumentadas se compilan en un APK (por separado del APK de tu app), deben tener su propio archivo AndroidManifest.xml. Sin embargo, Gradle automáticamente genera este archivo durante la compilación para que no se vea en el conjunto de fuentes de tu proyecto. Puedes agregar tu propio archivo de manifiesto si es necesario, por ejemplo, a fin de especificar un valor diferente para `minSdkVersion` o registrar receptores de ejecución solo para tus pruebas. Cuando se compila tu app, Gradle combina varios archivos de manifiesto en un manifiesto.
 
-## APIS TEST
+## APIs TEST
 
 Loas siguientes son las más comunes APIs para testear apps en android.
 
@@ -43,6 +43,13 @@ LA librería **Android Testing Support** nos proporciona un conjunto de APIs que
 -  **AndroidJUnitRunner**:ejecutor de pruebas compatibles con JUnit 4 para Android. 
 -  **Espresso**:Un marco de pruebas de IU; Adecuado para pruebas de interfaz de usuario funcional dentro de una aplicación.
 -  **UI Automator**:Un marco de pruebas de interfaz de usuario adecuado para pruebas de interfaz de usuario entre aplicaciones múltiples entre el sistema y las aplicaciones instaladas.
+
+###  AndroidJUnitRunner
+
+Es un ejecutor de pruebas JUnit que permite ejecutar las clases de pruebas de estilo de JUnit3 o JUnit4 en dispositivos Android, incluidos aquellos que usan los frameworks de pruebas **Espresso** e **UI Automator**. El ejecutor de pruebas maneja la carga del paquete de pruebas y la app a prueba con un dispositivo, que ejecuta las pruebas e informa de los resultados de estas. Si creamos una calse de prueba instrumentada JUnit4 para que se ejecute en un dispositivo o emulador, la clase de prueba debe contener un perfijo con la anotación `` @RunWith(AndroidJUnit4.class)``.
+
+[https://developer.android.com/topic/libraries/testing-support-library/index.html?hl=es](https://developer.android.com/topic/libraries/testing-support-library/index.html?hl=es)
+
 
 
  
