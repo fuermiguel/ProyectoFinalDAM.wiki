@@ -46,6 +46,14 @@ Un método de test comienza con la notación <em>@Test</em> y conteniendo el có
 -  @AfterClass:Utilice esta anotación para especificar métodos estáticos para que la clase de prueba invoque sólo después de ejecutar todas las pruebas de la clase. Este paso de prueba es útil para liberar cualquier recurso asignado en el bloque @BeforeClass.Utilice esta anotación para especificar métodos estáticos para que la clase de prueba invoque sólo después de ejecutar todas las pruebas de la clase. Este paso de prueba es útil para liberar cualquier recurso asignado en el bloque @BeforeClass.
 -  @Test(timeout=):Algunas anotaciones admiten la posibilidad de pasar elementos en los que puede establecer valores. Por ejemplo, puede especificar un período de tiempo de espera para la prueba. Si la prueba comienza pero no se completa dentro del período de tiempo de espera especificado, automáticamente falla. Debe especificar el período de tiempo de espera en milisegundos, por ejemplo: @Test (timeout = 5000).
 
+###  Assert métodos
+
+Para probar que los componentes de la aplicación devuelven los resultados esperados, utilizamos los métodos junit.Assert para realizar comprobaciones de validación (o afirmaciones) para comparar el estado del componente bajo prueba con algún valor esperado. Para hacer las pruebas más legibles, puede utilizar Hamcrest matchers (como los métodos is () y equalTo () para hacer coincidir el resultado devuelto con el resultado esperado.
+
+https://github.com/hamcrest/JavaHamcrest
+
+[http://junit.org/junit4/javadoc/latest/org/junit/Assert.html](http://junit.org/junit4/javadoc/latest/org/junit/Assert.html)
+
 ##  Android Testing Support Library
 
 LA librería **Android Testing Support** nos proporciona un conjunto de APIs que nos permite construir rapidamente un codigo de test ejecutable para las apps, incluyendo JUnit4 y test funcionales de IU. La biblioteca incluye las siguientes API basadas en instrumentación que son útiles cuando se desea automatizar las pruebas:
