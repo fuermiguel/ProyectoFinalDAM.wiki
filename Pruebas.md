@@ -68,8 +68,6 @@ Es un ejecutor de pruebas JUnit que permite ejecutar las clases de pruebas de es
 
 [https://developer.android.com/topic/libraries/testing-support-library/index.html?hl=es](https://developer.android.com/topic/libraries/testing-support-library/index.html?hl=es)
 
-
-
  
 
 Referencias:
