@@ -54,6 +54,8 @@ https://github.com/hamcrest/JavaHamcrest
 
 [http://junit.org/junit4/javadoc/latest/org/junit/Assert.html](http://junit.org/junit4/javadoc/latest/org/junit/Assert.html)
 
+[ClienteTest](https://github.com/fuermiguel/ProyectoFinalDAM/blob/master/app/src/test/java/com/example/fuerm/primeracouchbaseapp/objetos/ClienteTest.java)
+
 ##  Android Testing Support Library
 
 LA librería **Android Testing Support** nos proporciona un conjunto de APIs que nos permite construir rapidamente un codigo de test ejecutable para las apps, incluyendo JUnit4 y test funcionales de IU. La biblioteca incluye las siguientes API basadas en instrumentación que son útiles cuando se desea automatizar las pruebas:
