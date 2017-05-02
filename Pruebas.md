@@ -54,6 +54,8 @@ https://github.com/hamcrest/JavaHamcrest
 
 [http://junit.org/junit4/javadoc/latest/org/junit/Assert.html](http://junit.org/junit4/javadoc/latest/org/junit/Assert.html)
 
+Ejemplo de prueba unitaria:
+
 [ClienteTest](https://github.com/fuermiguel/ProyectoFinalDAM/blob/master/app/src/test/java/com/example/fuerm/primeracouchbaseapp/objetos/ClienteTest.java)
 
 ##  Android Testing Support Library
