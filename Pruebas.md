@@ -56,7 +56,7 @@ https://github.com/hamcrest/JavaHamcrest
 
 Ejemplo de prueba unitaria:
 
-[ClienteTest](https://github.com/fuermiguel/ProyectoFinalDAM/blob/master/app/src/test/java/com/example/fuerm/primeracouchbaseapp/objetos/ClienteTest.java)
+[ClienteTest](https://github.com/fuermiguel/ProyectoFinalDAM/blob/master/app/src/test/java/com/example/fuerm/gestionoficinatecnica/objetos/ClienteTest.java)
 
 ##  Android Testing Support Library
 
