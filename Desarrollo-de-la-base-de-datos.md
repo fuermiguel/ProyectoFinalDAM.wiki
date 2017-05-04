@@ -26,7 +26,7 @@ En matemáticas, un singleton es una secuencia de un solo elemento o un conjunto
 
 En nuestro código queda de la siguiente manera:
 
-[SingletonDB.java](https://github.com/fuermiguel/ProyectoFinalDAM/blob/master/app/src/main/java/com/example/fuerm/primeracouchbaseapp/SingletonDB.java)
+[SingletonDB.java](https://github.com/fuermiguel/ProyectoFinalDAM/blob/master/app/src/main/java/com/example/fuerm/gestionoficinatecnica/SingletonDB.java)
 
 Referencias:
 [https://applecoding.com/guias/patrones-diseno-software-singleton](https://applecoding.com/guias/patrones-diseno-software-singleton)
