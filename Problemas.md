@@ -4,8 +4,10 @@
 
 Cuando la app y las bibliotecas a las que hace referencia alcanxzan un tamaño determinado, se producen errores de compilación. En mi caso es este: 
 
-```Error:Execution failed for task ':app:transformClassesWithDexForDebug'.
-> com.android.build.api.transform.TransformException: com.android.ide.common.process.ProcessException: java.util.concurrent.ExecutionException: com.android.dex.DexException: Multiple dex files define Lorg/hamcrest/Description;´´´
+<code>
+Error:Execution failed for task ':app:transformClassesWithDexForDebug'.
+> com.android.build.api.transform.TransformException: com.android.ide.common.process.ProcessException: java.util.concurrent.ExecutionException: com.android.dex.DexException: Multiple dex files define Lorg/hamcrest/Description´´´
+</code>
 
 La solución se encuentra en:
 
