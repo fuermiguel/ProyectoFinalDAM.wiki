@@ -12,3 +12,7 @@ Error:Execution failed for task ':app:transformClassesWithDexForDebug'.
 La solución se encuentra en:
 
 [https://developer.android.com/studio/build/multidex.html?hl=es-419](https://developer.android.com/studio/build/multidex.html?hl=es-419)
+
+
+Error:Execution failed for task ':app:transformClassesWithJarMergingForDebug'.
+> com.android.build.api.transform.TransformException: java.util.zip.ZipException: duplicate entry: org/hamcrest/BaseDescription.class
