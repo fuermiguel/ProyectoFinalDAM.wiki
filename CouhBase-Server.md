@@ -10,8 +10,8 @@ El Administrador de clústeres es el componente principal que orquesta las opera
 
 **Bucket**: Un bucket es un contenedor lógico para un conjunto de elementos relacionados, como pares de valores clave o documentos. **Los cubos son similares a las bases de datos en las bases de datos relacionales**. Proporcionan un recurso de administración de recursos para el grupo de datos que contienen. Las aplicaciones pueden utilizar uno o más cubos para almacenar sus datos. A través de la configuración, los buckets proporcionan segregación a lo largo de los siguientes límites:
 
--     Administración de caché e IO
--     Autenticación
--     Replicación y replicación cruzada de datacenter (XDCR)
--     Indexación y vistas
+-  Administración de caché e IO
+-  Autenticación
+-  Replicación y replicación cruzada de datacenter (XDCR)
+-  Indexación y vistas
 
