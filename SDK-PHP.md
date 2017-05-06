@@ -9,7 +9,10 @@ Cando usamos windows podemos descargar un archivo binario [Archivo](http://windo
 **PECL** es un repositorio para extensiones PHP, nos proporciona un directorio de todas las extensiones conocidas listas para descargar.El empaquetado y sistema de distribución usado es el de **PEAR**
 
 1  Localizamos el archivo php.ini
-2  Insertamos la siguiente linea en la sección [PHP] <code>extension=couchbase.dll</code>
+2  Insertamos la siguiente linea en la sección [PHP] <code>extension=php_couchbase.dll</code>
+3  copiamos el contenido del archivo descargado de PECL en la carpeta **ext** que se encuentra en el directorio de PHP
+
+No olvidarnos de añadir el directorio de php a la variable de entorno PATH
 
 # Couchbase PHP Client
 
