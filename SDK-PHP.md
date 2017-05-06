@@ -1,6 +1,7 @@
 ##  Usando el SDK PHP
 
 Nos permite conectarnos al cluster de Coucbase server desde PHP.
+El Couchbase PHP SDK es compatible con ambos PHP 5.6 y 7.0.
 
 ##  Instalandolo en Windows
 
