@@ -12,5 +12,11 @@ Para instalar el SDK, usamos **npm**.(npm es el manejador de paquetes por defect
 
 Para que me funcionase tuve que ejecutar primero ```npm install -g windows-build-tools``` from an elevated PowerShell (run as Administrator).
 
+Referencias:
+
+[https://developer.couchbase.com/documentation/server/current/sdk/nodejs/start-using-sdk.html](https://developer.couchbase.com/documentation/server/current/sdk/nodejs/start-using-sdk.html)
+
+[https://developer.couchbase.com/documentation/server/4.0/sdks/node-2.0/introduction.html](https://developer.couchbase.com/documentation/server/4.0/sdks/node-2.0/introduction.html)
+
 
 
