@@ -28,20 +28,25 @@ $ mkdir static/js
 $ mkdir static/css
 </pre></code>
 
-El ``js`` y ``css`` dentro de ``static``, se usan para incorporar las librerias de **JQuery** y **TwitterBootstrap**
+El <em>js</em> y <em>css</em> dentro de <em>static</em>, se usan para incorporar las librerias de **JQuery** y **TwitterBootstrap**
 
 ## Configurando las views
 
 Como la aplicación tiene que mostrar un listado de proyectos por tipo de proyecto. Abrimos la consola de administración de Couchbase Server y pulsamos en **Views** y creamos una **Developement View** para definir la vista(consulta). Necesitamos dar un nombre tanto al **document desing** como al **actual view**
 
--  Design Document Name: _design/dev_beer
+-  Design Document Name: _design/dev_proyecto
 
--  View Name: by_name
+-  View Name: by_type
 
+Lo siguiente es definir la map functions. 
 
-##  Creando Views para la consulta de la base de datos
+    function (doc, meta) {
+      if(doc.type && doc.type == "plan_de_emergencia") {
+        emit(doc.name, null);
+      }
+    }
 
-Para crear las views(consultas) manualmente, utilizamos la consola de administración de Couchbase server. En el bucket correspondiente pulsamos el botón Views y dentro de la pantalla view pulsamos el botón **Create Developmnet View**, le damos nombre a la view y definimos la fución correspondiente.
+Por último hay que que poner el desing documents en producción. Esto lo hacemos pulsando el botón **Publish**
 
 Referencias:
 
