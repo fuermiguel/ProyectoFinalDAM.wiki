@@ -15,7 +15,7 @@ Cando usamos windows podemos descargar un archivo binario [Archivo](http://windo
 
 No olvidarnos de añadir el directorio de php a la variable de entorno PATH
 
-**Nota:** No vamos a usar este SDK porque consideramos más optimo usar el de node, que trabaja mejor con los archivos Json.
+**Nota:** __No vamos a usar este SDK porque consideramos más optimo usar el de node, que trabaja mejor con los archivos Json__.
 
 Referencias:
 
