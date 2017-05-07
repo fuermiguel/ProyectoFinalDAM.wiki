@@ -10,5 +10,7 @@ Para instalar el SDK, usamos **npm**.(npm es el manejador de paquetes por defect
 
 ``` npm install couchbase ```
 
+Para que me funcionase tuve que ejecutar primero ```npm install -g windows-build-tools``` from an elevated PowerShell (run as Administrator).
+
 
 
