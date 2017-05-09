@@ -48,11 +48,22 @@ Lo siguiente es definir la map functions.
 
 Por último hay que que poner el desing documents en producción. Esto lo hacemos pulsando el botón **Publish**
 
+##  Express
+
+Express es una infraestructura de aplicaciones web Node.js mínima y flexible que proporciona un conjunto sólido de características para las aplicaciones web y móviles.
+
+##  Jade
+
+Jade es un motor de plantillas de alto rendimiento fuertemente influenciado por Haml y implementado con JavaScript para nodos y navegadores. 
+
 Referencias:
 
 [https://developer.couchbase.com/documentation/server/current/sdk/nodejs/start-using-sdk.html](https://developer.couchbase.com/documentation/server/current/sdk/nodejs/start-using-sdk.html)
 
 [https://developer.couchbase.com/documentation/server/4.0/sdks/node-2.0/introduction.html](https://developer.couchbase.com/documentation/server/4.0/sdks/node-2.0/introduction.html)
 
+[http://expressjs.com/es/](http://expressjs.com/es/)
+
+[https://www.npmjs.com/package/jade](https://www.npmjs.com/package/jade)
 
 
