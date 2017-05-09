@@ -13,6 +13,6 @@
 * **[[Sync Gateway]]**
 * **[[Couhbase Server]]**
 * **[[SDK PHP]]**
-* **[[SDK node.js]]**
+* **[[SDK node.js, Express y Jade]]**
 
 
