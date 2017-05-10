@@ -66,4 +66,6 @@ Referencias:
 
 [https://www.npmjs.com/package/jade](https://www.npmjs.com/package/jade)
 
+[http://learnjade.com/](http://learnjade.com/)
+
 
