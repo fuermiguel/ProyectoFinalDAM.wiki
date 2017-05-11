@@ -52,6 +52,34 @@ Por último hay que que poner el desing documents en producción. Esto lo hacemo
 
 Express es una infraestructura de aplicaciones web Node.js mínima y flexible que proporciona un conjunto sólido de características para las aplicaciones web y móviles.
 
+Está compuesto por:
+
+-  Direccionamientos
+-  Funciones Middleware
+
+Funciones middleware, son funciones que rienen acceso a:
+
+-  Al objeto solicitus(req)
+-  Al objeto respuesta(res)
+-  A la siguiente función middleware(next)
+
+Que se puede hacer con estas funciones:
+
+-  Ejecutar cualquier código
+-  Realizar cambios en la solicitud y objetos de respuesta.
+-  Finalizar el ciclo de solicitud/respuesta.
+-  Invocar a la siguiente función middleware.
+
+nota: si no finalizamos un ciclo solicitud/respuesta, hay que llamar a la siguiente función middleware
+
+Tipos de funciones middleware:
+
+-  Nivel de aplicación
+-  Nivel de direccionamiento
+-  Manejo de errores
+-  Incorporado
+-  Terceros
+
 ##  Jade
 
 Jade es un motor de plantillas de alto rendimiento fuertemente influenciado por Haml y implementado con JavaScript para nodos y navegadores. 
