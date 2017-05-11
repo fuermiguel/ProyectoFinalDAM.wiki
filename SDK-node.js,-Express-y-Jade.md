@@ -92,6 +92,8 @@ Referencias:
 
 [http://docs.couchbase.com/sdk-api/couchbase-node-client-2.0.0/index.html](http://docs.couchbase.com/sdk-api/couchbase-node-client-2.0.0/index.html)
 
+[http://ottocol.github.io/ADI_1516/practicas/2_intro_Node/enunciado.html](http://ottocol.github.io/ADI_1516/practicas/2_intro_Node/enunciado.html)
+
 [http://expressjs.com/es/](http://expressjs.com/es/)
 
 [https://www.npmjs.com/package/jade](https://www.npmjs.com/package/jade)
