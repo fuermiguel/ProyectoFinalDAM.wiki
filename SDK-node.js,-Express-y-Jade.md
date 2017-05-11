@@ -90,6 +90,8 @@ Referencias:
 
 [https://developer.couchbase.com/documentation/server/4.0/sdks/node-2.0/introduction.html](https://developer.couchbase.com/documentation/server/4.0/sdks/node-2.0/introduction.html)
 
+[http://docs.couchbase.com/sdk-api/couchbase-node-client-2.0.0/index.html](http://docs.couchbase.com/sdk-api/couchbase-node-client-2.0.0/index.html)
+
 [http://expressjs.com/es/](http://expressjs.com/es/)
 
 [https://www.npmjs.com/package/jade](https://www.npmjs.com/package/jade)
