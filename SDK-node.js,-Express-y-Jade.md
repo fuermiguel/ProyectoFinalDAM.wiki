@@ -11,7 +11,7 @@ Cuando se llama a “B”, ésta ejecuta “A”. Para conseguirlo, usualmente l
 a “B” es el puntero a “A”.”
 </pre>
 
-Esto quiere decir, que cuando cierta función termina de realizar todo lo que tiene que hacer, ejecutará una función que le fue pasada como argumento.    
+Esto quiere decir, que cuando cierta función termina de realizar todo lo que tiene que hacer, ejecutará una función que le fue pasada como argumento. Este sistema es el primer paso para manejar la asincronía.   
 
 ##  Usando el SDK node.js
 
