@@ -1,3 +1,7 @@
+##  Node.js
+
+Es un entorno JavaScript de lado de servidor que utiliza un **modelo asíncrono y dirigido por eventos**. 
+
 ##  Usando el SDK node.js
 
 Bajamos el instalador de la pagina oficial y lo instalamos
