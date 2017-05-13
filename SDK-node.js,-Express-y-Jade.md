@@ -2,6 +2,17 @@
 
 Es un entorno JavaScript de lado de servidor que utiliza un **modelo asíncrono y dirigido por eventos**. 
 
+##  Conceptos
+
+<pre>
+“En programación de computadoras, una devolución de llamada o retrollamada (en
+inglés: callback) es una función “A” que se usa como argumento de otra función “B”.
+Cuando se llama a “B”, ésta ejecuta “A”. Para conseguirlo, usualmente lo que se pasa
+a “B” es el puntero a “A”.”
+</pre>
+
+Esto quiere decir, que cuando cierta función termina de realizar todo lo que tiene que hacer, ejecutará una función que le fue pasada como argumento.    
+
 ##  Usando el SDK node.js
 
 Bajamos el instalador de la pagina oficial y lo instalamos
