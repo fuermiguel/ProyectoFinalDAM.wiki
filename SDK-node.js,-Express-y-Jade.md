@@ -27,6 +27,9 @@ Cuando en JavaScript se habla de asincronía, lo que realmente esta ocurriendo e
 dejamos de ejecutar partes de nuestro script de manera secuencial. Esto crea un efecto
 curioso que tiene como consecuencia, un script muy escalable y rápido, ya que el sistema
 no espera a que algo termine para seguir ejecutando el resto del script.
+Será el programador quien maneje la asincronía. La asincronía es tan potente, que no existe 
+otra forma de trabajar sobre Node.js. Por eso Nodejs está concebido -de principio a fin- como un sistema
+asíncrono.
 
 
 ##  Usando el SDK node.js
