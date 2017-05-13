@@ -31,6 +31,13 @@ Será el programador quien maneje la asincronía. La asincronía es tan potente,
 otra forma de trabajar sobre Node.js. Por eso Nodejs está concebido -de principio a fin- como un sistema
 asíncrono.
 
+Existen muchas formas de manejar la asincronía.
+
+-  Paso de continuadores (Callbacks). [Ejemplo en pdf pag97-98](http://hotgram1.filmiro.com/53/41/0/4956647114353410056.pdf)
+-  Eventos.
+-  Promesas (ECMA6 y librerías...).
+-  Generadores (ECMA6, Closures, etc
+
 
 ##  Usando el SDK node.js
 
