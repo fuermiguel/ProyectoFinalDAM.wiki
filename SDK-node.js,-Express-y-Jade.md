@@ -13,6 +13,22 @@ a “B” es el puntero a “A”.”
 
 Esto quiere decir, que cuando cierta función termina de realizar todo lo que tiene que hacer, ejecutará una función que le fue pasada como argumento. Este sistema es el primer paso para manejar la asincronía.   
 
+__**La naturaleza de la Asincronía**__
+
+Hasta ahora todo el código que vimos se ejecutaba de una manera lógica, previsible
+y secuencial. Cada línea de código era ejecutada después de la anterior, tardara lo
+que tardara. Este estilo de programación es ineficiente y bloqueante, lo que en el
+mundo de la web es intolerable.
+La asincronía es una caracteristica propia de ciertos métodos que permiten su
+ejecución en un segundo plano. De tal forma que resulta imposible saber cuando
+terminarán y además antes de terminar su ejecucción se ejecutan la siguiente línea
+de código.
+Cuando en JavaScript se habla de asincronía, lo que realmente esta ocurriendo es que
+dejamos de ejecutar partes de nuestro script de manera secuencial. Esto crea un efecto
+curioso que tiene como consecuencia, un script muy escalable y rápido, ya que el sistema
+no espera a que algo termine para seguir ejecutando el resto del script.
+
+
 ##  Usando el SDK node.js
 
 Bajamos el instalador de la pagina oficial y lo instalamos
