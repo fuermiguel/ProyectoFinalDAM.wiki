@@ -4,9 +4,9 @@
 
 ##  Android
 
-Es un sistema operativo basado en el núcleo Linux. Fuediseñado principalmente para dispositivos moviles con patalla táctil, como teléfonos inteligentes, tablets y también relojes inteligentes, televisores y automóviles.
-Es un modelo de desarrollo de **código abierto** núcleo monolítco y para la interface grafica usa Material Design.
-Licencia Apache 2.0 y GNU GPL
+Es un sistema operativo basado en el núcleo Linux. Fue diseñado principalmente para dispositivos moviles con patalla táctil, como teléfonos inteligentes, tablets y también relojes inteligentes, televisores y automóviles.
+Es un modelo de desarrollo de **código abierto**, núcleo monolítco y para la interface grafica usa Material Design.
+**Licencia Apache 2.0 y GNU GPL**
 
 ##  Couchbase
 
