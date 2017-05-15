@@ -1,9 +1,9 @@
 ## Tabla de contenidos
 
 * **[[Home]]**
-* **[[Tecnologías]]**
 * **[[Fases de desarrollo del software]]**
 * **[[Planificación]]**
+* **[[Tecnologías]]**
 * **[[Configuración de gradle]]**
 * **[[Modelado de la base de datos]]**
 * **[[Control de acceso]]**
