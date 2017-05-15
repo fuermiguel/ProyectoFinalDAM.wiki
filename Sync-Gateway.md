@@ -25,34 +25,6 @@ Cuando la instalación se completa sync gateway se instala como un servicio pero
 
 Lo iniciamos desde el panel de servicios de windows.
 
-##  Como conectar Sync Gateway al Couchbase Server
-
--  Descargar e instalar Couchbae Server.
--  Abrir la consola de Couchbase Server en http://localhost:8091.
--  En la barra de herramientas seleccionar la pestaña **Data Buckets** y pulsar el botón **Create New Data Bucket**.
--  Creamos un nuevo Data Bucket. Lo llamamos sync_gateway que es el que usa por defecto Sync Gateway. Si se especifica otro nombre, es necesario especificarlo en el archivo de configuración o via linea de comandos.
--  Especificamos los datos de configuración.
-
-    <div>
-<pre>
-{
-    "log": ["*"],
-    "databases": {
-        "db": {
-            "server": "http://localhost:8091",
-            "bucket": "mobile_bucket",
-            "users": { "GUEST": { "disabled": false, "admin_channels": ["*"] } }
-        }
-    }
-}
-</pre>
-</div>
-
-Los archivos de configuración se encuentran en C:\Program Files (x86)\Couchbase\data
-
-**Nota**: No añadir, modificar o borrar datos en el bucket desde el Couchserver, o podria llevar a error al Sync Gateway. Para modificar documentos, se recomienda usar la API REST de Sync Gateway.
-Hay que adaptar la configuración del firewall para permitir la conexión a los siguientes puertos: 4369, 8091 al 8094, 9100 al 9105, 9998, 9999, 11209 al 11211, 11214, 11215, 18091 al 18093, y desde 21100 al 21299.
-
 ##  Archivo de configuración
 
 Este archivo determina el copmportamiento de Sync Gateway en tiempo de ejecución. Incluye la configuración de la base de datos o conjunto de bases de datos con las que Sync Gateway tiene que interactuar. Todas las propiedades de la configuración tienen valores por defecto.
@@ -98,6 +70,33 @@ Las diferentes secciones a configurar son:
     -  Webhook event handler
     -  Configuración cache
 
+##  Como conectar Sync Gateway al Couchbase Server
+
+-  Descargar e instalar Couchbae Server.
+-  Abrir la consola de Couchbase Server en http://localhost:8091.
+-  En la barra de herramientas seleccionar la pestaña **Data Buckets** y pulsar el botón **Create New Data Bucket**.
+-  Creamos un nuevo Data Bucket. Lo llamamos sync_gateway que es el que usa por defecto Sync Gateway. Si se especifica otro nombre, es necesario especificarlo en el archivo de configuración o via linea de comandos.
+-  Especificamos los datos de configuración.
+
+    <div>
+<pre>
+{
+    "log": ["*"],
+    "databases": {
+        "db": {
+            "server": "http://localhost:8091",
+            "bucket": "mobile_bucket",
+            "users": { "GUEST": { "disabled": false, "admin_channels": ["*"] } }
+        }
+    }
+}
+</pre>
+</div>
+
+Los archivos de configuración se encuentran en C:\Program Files (x86)\Couchbase\data
+
+**Nota**: No añadir, modificar o borrar datos en el bucket desde el Couchserver, o podria llevar a error al Sync Gateway. Para modificar documentos, se recomienda usar la API REST de Sync Gateway.
+Hay que adaptar la configuración del firewall para permitir la conexión a los siguientes puertos: 4369, 8091 al 8094, 9100 al 9105, 9998, 9999, 11209 al 11211, 11214, 11215, 18091 al 18093, y desde 21100 al 21299.
 
 
 ### Acediendo y modificando bucket de Sync Gateway
