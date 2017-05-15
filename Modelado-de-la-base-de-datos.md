@@ -26,6 +26,8 @@ Proyecto:
 
 ![jsonProyecto](Imagenes/jsonProyecto.PNG)
 
+[cliente.json](https://github.com/fuermiguel/ProyectoFinalDAM/blob/master/app/src/main/java/com/example/fuerm/gestionoficinatecnica/objetos/Cliente.java)
+
 **Nota**: Usamos propiedad "type" para almacenar el tipo de entidad en cada documento.
 Formato para tiempo será el ISO-8601 format(YYYY-MM-DDThh:mm:ssZ)
 El ID del documento puede ser predefinido por la aplicación o automaticamente generado por la base de datos.
