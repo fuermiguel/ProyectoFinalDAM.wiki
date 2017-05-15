@@ -1,0 +1,16 @@
+{
+  "interface": ":4984",       
+  "adminInterface": ":4985",
+  "log": ["*"],
+  "databases": {              
+    "app_gestion_oficina_tecnica": {  
+    "server": "http://localhost:8091",
+    "bucket": "app_gestion_oficina_tecnica",
+    "users": {
+        "GUEST": {"disabled": true},
+        "miguel": {"password": "pass"},
+        "juan": {"password": "pass"}
+      }
+    }
+  }
+}

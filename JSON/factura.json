@@ -1,0 +1,9 @@
+{
+  "id_factura": "0001",
+  "cif_cliente" : "",
+  "direccion_factura" : "una cualquiera",
+  "proyecto" : {
+    "id_proyecto" : "0001"
+  },
+  "type" : "factura_proyecto"
+}

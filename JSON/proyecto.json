@@ -1,0 +1,23 @@
+{
+ "id_proyecto" : "00001",
+ "tipo_proyecto " : "",
+ "direccion_proyecto " : "Benito Perez Galdós",
+ "type" : "proyecto",
+ "cliente" : {
+   "cif" : "42860010q",
+   "nombre" : "Miguel"
+   },
+   "facturas" : [
+     {
+       "id_factura" : "0001",
+       "direcion_factura" : "una cuaquiera",
+       "cantidad" : "100"
+     },
+     {
+        "id_factura" : "0002",
+        "direcion_factura" : "una cuaquiera",
+        "cantidad" : "500"
+     }
+     ]
+     
+}

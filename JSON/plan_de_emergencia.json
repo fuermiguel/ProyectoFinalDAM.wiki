@@ -1,0 +1,112 @@
+{
+    "tipo":"plan_de_emergencia",
+    "cliente":{
+    "cif":"42860010Q",
+    "nombre":"Miguel",
+    "telefono_fijo":928666666,
+    "telefono_movil":666666666,
+    "apellidos":{
+        "primer_apellido":"González",
+        "segundo_apellido":"Canales"
+      },
+    "direccion_cliente":{
+        "pais":"España",
+        "provincia":"Las Palmas",
+        "municipio":"Puerto del rosario",
+        "calle":"calle",
+        "codigo_postal":35006
+      }
+    },
+    "obra":{
+      "direccion_obra":{
+        "pais":"España",
+        "provincia":"Las Palmas",
+        "municipio":"Puerto",
+        "calle":"calle2",
+        "codigo_postal":35600
+        }
+    },
+    "ficha":{
+      "localizacion":"localizacion",
+      "numero_participantes":100,
+      "presencia_menores":true,
+      "accesible_discapacitados":true,
+      "tipo_evento":"tipo",
+      "horario":"date",
+      "ambulancia":{
+        "presencia":true,
+        "tipo":"tipo"
+      },
+      "venta_alcohol":false,
+      "numero_aseos":10,
+      "aseos":[{
+        "aseo": {
+            "localizacion":"localizacion",
+            "tipo":"tipo"
+          }
+        }],
+      "cortar_calles":false,
+      "numero_hinchables":1,
+      "hinchables":[{
+        "hinchable":{
+          "tipo":"tipo",
+          "medidas":{
+           "alto":10,
+           "ancho":10,
+           "profundo":10
+          },
+          "anclajes":true,
+          "datos_responsables":{
+            "cif":"42860010Q",
+            "direccion_responsables":{
+              "pais":"España",
+              "provincia":"Las Palmas",
+              "municipio":"Puerto del Rosario",
+              "calle":"calle3",
+              "codigo_postal":"35600"
+            },
+            "telefono_movil":"666555555",
+            "telefono_fijo":"928222222"
+          }
+      }}],
+      "numero_carpas":1,  
+      "carpas":[{
+        "carpa":{
+          "modelo":"modelo",
+          "medidas":{
+            "alto":10,
+            "ancho":10,
+            "profundo":10
+          },
+          "anclajes":true,
+          "datos_responsables":{
+            "cif":"42860010Q",
+            "direccion_responsables":{
+              "pais":"España",
+              "provincia":"Las Palmas"
+              "municipio":"Puerto del Rosario",
+              "calle":"calle4"
+              "codigo_postal":35600
+            },
+            "telefono_movil":666888888,
+            "telefono_fijo":928111111
+        }
+     }}]
+    },
+    "facturacion":{
+      "numero_facturas" = 1
+      "facturas":[{
+       "factura":{
+         "id_factura":"A00001"
+         "cif/dni":"42860010Q",
+         "direccion_facturacion":{  
+          "pais":"España",
+          "provincia":"Las Palmas"
+          "municipio":"Tuineje",
+          "calle":"Otra",
+          "codigo_postal":"35500"
+          }
+       }]
+      }
+    }
+}
