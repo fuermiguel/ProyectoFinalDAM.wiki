@@ -67,14 +67,17 @@ Tienen un sintaxis no estandar JSON.
 <div>
 <pre>
 {
-  "interface": ":4984",        // Begin server configuration
+  "interface": ":4984",       
   "adminInterface": ":4985",
-  "log": ["REST"],
-  "databases": {               // Begin database configuration
-    "sync_gateway": {
+  "log": ["*"],
+  "databases": {              
+    "app_gestion_oficina_tecnica": {  
     "server": "http://localhost:8091",
-    "bucket": "sync_gateway",
-    "sync": `function(doc) {channel(doc.channels);}`
+    "bucket": "app_gestion_oficina_tecnica",
+    "users": {
+        "GUEST": {"disabled": true},
+        "miguel": {"password": "pass"}
+      }
     }
   }
 }
@@ -95,7 +98,7 @@ Las diferentes secciones a configurar son:
     -  Webhook event handler
     -  Configuración cache
 
-[El mio](C:\Program Files (x86)\Couchbase)
+
 
 ### Acediendo y modificando bucket de Sync Gateway
 
