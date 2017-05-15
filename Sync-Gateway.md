@@ -210,7 +210,7 @@ Muchos casos de uso requieren de una politica de autorización para la replicaci
     "mydatabase": {
       "users": {
         "GUEST": {"disabled": true},
-        "john": {"password": "pass"}
+        "Miguel": {"password": "pass"}
       }
     }
   }
