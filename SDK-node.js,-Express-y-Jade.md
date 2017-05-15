@@ -121,6 +121,8 @@ Tipos de funciones middleware:
 -  Incorporado
 -  Terceros
 
+[funciones middleware.](http://expressjs.com/es/guide/writing-middleware.html)
+
 ##  Jade
 
 Jade es un motor de plantillas de alto rendimiento fuertemente influenciado por Haml y implementado con JavaScript para nodos y navegadores. 
