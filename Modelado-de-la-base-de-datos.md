@@ -22,7 +22,7 @@ Cliente:
 
 ![jsonCliente](https://github.com/fuermiguel/Imagenes/blob/master/jsonCliente.PNG)
 
-[cliente.json](JSON/Cliente.json)
+[Cliente.json](JSON/cliente.json)
 
 **Nota**: Usamos propiedad "type" para almacenar el tipo de entidad en cada documento.
 Formato para tiempo será el ISO-8601 format(YYYY-MM-DDThh:mm:ssZ)
