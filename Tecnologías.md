@@ -4,14 +4,25 @@
 
 ##  Android
 
+Es un sistema operativo basado en el núcleo Linux. Fuediseñado principalmente para dispositivos moviles con patalla táctil, como teléfonos inteligentes, tablets y también relojes inteligentes, televisores y automóviles.
+Es un modelo de desarrollo de **código abierto** núcleo monolítco y para la interface grafica usa Material Design.
+Licencia Apache 2.0 y GNU GPL
 
 ##  Couchbase
 
+
+
 ###  Couhbase Lite
+
+Couchbase Mobile es la plataforma de datos NoSQL, una pila completa para crear aplicaciones móviles y web rápidas, potentes y seguras. Con una base de datos incrustada completamente integrada, sincronización en tiempo real, seguridad a nivel de empresa y servidor de base de datos altamente escalable, Couchbase Mobile le permite centrarse en crear aplicaciones increíbles para sus usuarios en lugar de preocuparse por la administración de datos, redes, seguridad y escalado. Almacén de datos.
 
 ###  Sync Gateway
 
+Sync Gateway está integrado para sincronizar datos entre Couchbase Lite y el servidor Couchbase. Incluye replicación multi-maestro y resolución de conflictos automática y personalizada. También es compatible con la replicación peer-to-peer.
+
 ###  Couchbase Server
+
+Couchbase Server es una base de datos NoSQL, que se ha convertido en el estándar de facto para la construcción de sistemas de compromiso. Está diseñado con una arquitectura distribuida para rendimiento, escalabilidad y disponibilidad. Permite a los desarrolladores crear aplicaciones de forma más fácil y rápida aprovechando la potencia de SQL con la flexibilidad de JSON.
 
 ##  Node.js
 
