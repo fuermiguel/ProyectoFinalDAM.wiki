@@ -10,7 +10,7 @@ Es un modelo de desarrollo de **código abierto**, núcleo monolítco y para la 
 
 ##  Couchbase
 
-
+![plataformaCouchbase](Imagenes/couchbase.PNG)
 
 ###  Couhbase Lite
 
