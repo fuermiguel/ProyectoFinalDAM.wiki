@@ -71,6 +71,8 @@ $ mkdir static/css
 
 El <em>js</em> y <em>css</em> dentro de <em>static</em>, se usan para incorporar las librerias de **JQuery** y **TwitterBootstrap**
 
+[ProyectoNodeDAM](https://github.com/fuermiguel/ProyectoNodeDAM)
+
 ## Configurando las views
 
 Como la aplicación tiene que mostrar un listado de proyectos por tipo de proyecto. Abrimos la consola de administración de Couchbase Server y pulsamos en **Views** y creamos una **Developement View** para definir la vista(consulta). Necesitamos dar un nombre tanto al **document desing** como al **actual view**
