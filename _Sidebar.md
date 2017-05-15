@@ -1,6 +1,7 @@
 ## Tabla de contenidos
 
 * **[[Home]]**
+* **[[Tecnologías]]**
 * **[[Fases de desarrollo del software]]**
 * **[[Planificación]]**
 * **[[Configuración de gradle]]**
