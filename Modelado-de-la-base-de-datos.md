@@ -22,7 +22,7 @@ Cliente:
 
 ![jsonCliente](https://github.com/fuermiguel/Imagenes/blob/master/jsonCliente.PNG)
 
-[Cliente.json](JSON/cliente.json)
+[Plan_de_emergencia.json](JSON/plan_de_emergencia.json)
 
 [Cliente.java](https://github.com/fuermiguel/ProyectoFinalDAM/blob/master/app/src/main/java/com/example/fuerm/gestionoficinatecnica/objetos/Cliente.java)
 
