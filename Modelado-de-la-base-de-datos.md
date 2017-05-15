@@ -22,10 +22,6 @@ Cliente:
 
 ![jsonCliente](https://github.com/fuermiguel/Imagenes/blob/master/jsonCliente.PNG)
 
-Proyecto:
-
-![jsonProyecto](Imagenes/jsonProyecto.PNG)
-
 [cliente.json](https://github.com/fuermiguel/ProyectoFinalDAM/blob/master/app/src/main/java/com/example/fuerm/gestionoficinatecnica/objetos/Cliente.java)
 
 **Nota**: Usamos propiedad "type" para almacenar el tipo de entidad en cada documento.
