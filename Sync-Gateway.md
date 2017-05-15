@@ -228,7 +228,7 @@ El nombre y password añadido es el que será necesario para autentificarse desd
  private void startReplications() throws CouchbaseLiteException {
     Replication pull = this.getDatabaseInstance().createPullReplication(this.createSyncURL(false));
     Replication push = this.getDatabaseInstance().createPushReplication(this.createSyncURL(false));
-    Authenticator authenticator = AuthenticatorFactory.createBasicAuthenticator("laurent8", "meher056");
+    Authenticator authenticator = AuthenticatorFactory.createBasicAuthenticator("username", "password");
     pull.setAuthenticator(authenticator);
     push.setAuthenticator(authenticator);
     pull.setContinuous(true);
