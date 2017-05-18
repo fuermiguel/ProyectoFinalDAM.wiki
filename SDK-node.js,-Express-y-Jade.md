@@ -95,12 +95,16 @@ Por último hay que que poner el desing documents en producción. Esto lo hacemo
 
 Express es una infraestructura de aplicaciones web Node.js mínima y flexible que proporciona un conjunto sólido de características para las aplicaciones web y móviles.
 
+Express.js está basado en Connect, que es un framework extensible de manejo de servidores HTTP, el cual provee plugins de alto rendimiento conocidos como middleware.
+
+Middleware es un software que asiste a una aplicación para interactuar o comunicarse con otras aplicaciones, software, redes, hardware y/o sistemas operativos.
+
 Está compuesto por:
 
 -  Direccionamientos
 -  Funciones Middleware
 
-Funciones middleware, son funciones que rienen acceso a:
+Funciones middleware, son funciones que tienen acceso a:
 
 -  Al objeto solicitus(req)
 -  Al objeto respuesta(res)
