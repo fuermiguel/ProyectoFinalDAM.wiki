@@ -149,6 +149,6 @@ Jade es un motor de plantillas de alto rendimiento fuertemente influenciado por 
 
 [https://www.npmjs.com/package/jade](https://www.npmjs.com/package/jade)
 
-[http://learnjade.com/](http://learnjade.com/)
+[http://learnjade.com/](http://learnjade.com/tour/intro/)
 
 
