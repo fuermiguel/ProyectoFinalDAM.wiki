@@ -21,3 +21,5 @@ como usarlo:
  Glide.with(imagenCoche.getContext())
             .load(item.getIdDrawable())
             .into(imagenCoche);
+
+[http://www.hermosaprogramacion.com/2015/07/tutorial-para-crear-un-gridview-en-android/](http://www.hermosaprogramacion.com/2015/07/tutorial-para-crear-un-gridview-en-android/)
