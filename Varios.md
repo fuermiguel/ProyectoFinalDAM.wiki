@@ -39,8 +39,8 @@ Hay que tener encuenta algunos aspectos para hacerlo funcionar.
 [https://android-arsenal.com/details/1/1848](https://android-arsenal.com/details/1/1848)
 -  Hay que anular el estilo de la app antes de llamar al asistente, porque sino da problemas de actionbars duplicadas.
 Definimos dos estilos, uno con ActionBar y otro sin el. Los temas los aplicamos desde el manifest.xml----
-[http://stackoverflow.com/questions/27784886/this-activity-already-has-an-action-bar-supplied-by-the-window-decor-feature-ac](http://stackoverflow.com/questions/27784886/this-activity-already-has-an-action-bar-supplied-by-the-window-decor-feature-ac)----
--  Hay que colocar como recurso en assents\font los archivos Roboto-Bold.ttf y Roboto-Regular.ttf
+[http://stackoverflow.com/questions/27784886/this-activity-already-has-an-action-bar-supplied-by-the-window-decor-feature-ac](http://stackoverflow.com/questions/27784886/this-activity-already-has-an-action-bar-supplied-by-the-window-decor-feature-ac)
+-  Hay que colocar como recurso en assents\font los archivos Roboto-Bold.ttf y Roboto-Regular.ttf----
 [https://github.com/google/fonts/tree/master/apache/roboto](https://github.com/google/fonts/tree/master/apache/roboto)
 
 
