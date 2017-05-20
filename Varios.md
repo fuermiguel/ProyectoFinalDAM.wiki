@@ -43,6 +43,13 @@ Definimos dos estilos, uno con ActionBar y otro sin el. Los temas los aplicamos 
 -  Hay que colocar como recurso en assents\font los archivos Roboto-Bold.ttf y Roboto-Regular.ttf----
 [https://github.com/google/fonts/tree/master/apache/roboto](https://github.com/google/fonts/tree/master/apache/roboto)
 
+**Nota:** Tener cuidado de la versión que compilamos, si compilas la 1.0 el spinner no funciona ya que el gradle utilizado no está actualizado. Yo usé la versión 1.1.1
+
+[https://github.com/vijayrawatsan/android-json-form-wizard/issues/23](https://github.com/vijayrawatsan/android-json-form-wizard/issues/23)
+
+[https://android-arsenal.com/details/1/1848#!package](https://android-arsenal.com/details/1/1848#!package)
+
+
 
 
 
