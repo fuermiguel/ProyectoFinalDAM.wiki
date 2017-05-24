@@ -54,6 +54,10 @@ Definimos dos estilos, uno con ActionBar y otro sin el. Los temas los aplicamos 
 
 ![mockup.png](Imagenes/mockup.png)
 
+[https://balsamiq.com/products/mockups/](https://balsamiq.com/products/mockups/)
+
+[http://www.otherwiseonline.net/diferencias-entre-sketch-mockup-wireframe-prototipo/](http://www.otherwiseonline.net/diferencias-entre-sketch-mockup-wireframe-prototipo/)
+
 
 
 
