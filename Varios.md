@@ -52,7 +52,7 @@ Definimos dos estilos, uno con ActionBar y otro sin el. Los temas los aplicamos 
 ##  Mockups
 
 
-
+![mockup.png](Imagenes/mockup.png)
 
 
 
