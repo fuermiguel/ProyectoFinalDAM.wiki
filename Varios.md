@@ -51,6 +51,12 @@ Definimos dos estilos, uno con ActionBar y otro sin el. Los temas los aplicamos 
 
 ##  Mockups
 
+Representación estática de un diseño en calidad media o alta
+
+–  Representa la estructura de la información, visualiza el contenido y demuestra las funcionalidades básicas de una manera estática
+–  Permite revisar la parte visual real del proyecto
+
+El entregable es una imagen.
 
 ![mockup.png](Imagenes/mockup.png)
 
