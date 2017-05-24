@@ -56,7 +56,7 @@ Representación estática de un diseño en calidad media o alta
 –  Representa la estructura de la información, visualiza el contenido y demuestra las funcionalidades básicas de una manera estática
 –  Permite revisar la parte visual real del proyecto
 
-El entregable es una imagen.
+El entregable es una imagen. [EDT](https://github.com/fuermiguel/ProyectoFinalDAM/wiki/Planificaci%C3%B3n)
 
 ![mockup.png](Imagenes/mockup.png)
 
