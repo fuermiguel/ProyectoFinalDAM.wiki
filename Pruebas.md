@@ -14,7 +14,7 @@ Estas pruebas se ejecutan en la máquina virtual java de nuestra máquina.
 
 <p align="center">Ubicación: <code>module-name/src/androidTest/java/</code></p>
 
-Estas pruebas se ejecutan en u dispositivo o emulador hardware. Recomendado para pruebas de IU funcionales e integradoras para automatizar la interacción de usuarios, o cuando las pruebas tengan dependencias que los objetos ficticios no puedean contemplar.
+Estas pruebas se ejecutan en un dispositivo o emulador hardware. Recomendado para pruebas de IU funcionales e integradoras para automatizar la interacción de usuarios, o cuando las pruebas tengan dependencias que los objetos ficticios no puedean contemplar.
 
 Debido a que las pruebas instrumentadas se compilan en un APK (por separado del APK de tu app), deben tener su propio archivo AndroidManifest.xml. Sin embargo, Gradle automáticamente genera este archivo durante la compilación para que no se vea en el conjunto de fuentes de tu proyecto. Puedes agregar tu propio archivo de manifiesto si es necesario, por ejemplo, a fin de especificar un valor diferente para `minSdkVersion` o registrar receptores de ejecución solo para tus pruebas. Cuando se compila tu app, Gradle combina varios archivos de manifiesto en un manifiesto.
 
