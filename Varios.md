@@ -49,20 +49,6 @@ Definimos dos estilos, uno con ActionBar y otro sin el. Los temas los aplicamos 
 
 [https://android-arsenal.com/details/1/1848#!package](https://android-arsenal.com/details/1/1848#!package)
 
-##  Mockups
-
-Representación estática de un diseño en calidad media o alta
-
-–  Representa la estructura de la información, visualiza el contenido y demuestra las funcionalidades básicas de una manera estática
-–  Permite revisar la parte visual real del proyecto
-
-El entregable es una imagen. [EDT](https://github.com/fuermiguel/ProyectoFinalDAM/wiki/Planificaci%C3%B3n)
-
-![mockup.png](Imagenes/mockup.png)
-
-[https://balsamiq.com/products/mockups/](https://balsamiq.com/products/mockups/)
-
-[http://www.otherwiseonline.net/diferencias-entre-sketch-mockup-wireframe-prototipo/](http://www.otherwiseonline.net/diferencias-entre-sketch-mockup-wireframe-prototipo/)
 
 
 
