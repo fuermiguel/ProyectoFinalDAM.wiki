@@ -24,6 +24,9 @@ Sync Gateway está integrado para sincronizar datos entre Couchbase Lite y el se
 
 Couchbase Server es una base de datos NoSQL, que se ha convertido en el estándar de facto para la construcción de sistemas de compromiso. Está diseñado con una arquitectura distribuida para rendimiento, escalabilidad y disponibilidad. Permite a los desarrolladores crear aplicaciones de forma más fácil y rápida aprovechando la potencia de SQL con la flexibilidad de JSON.
 
+[**Licencia Apache2.0**](https://es.wikipedia.org/wiki/Apache_License)
+ 
+
 ###  Arquitectura
 
 ![arquitectura Couchbase](Imagenes/couchbase-mobile.jpg)
