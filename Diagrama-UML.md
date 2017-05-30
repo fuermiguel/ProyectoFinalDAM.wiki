@@ -1,7 +1,6 @@
 ##  Generar diagramas UML desde AndroidStudio
 
 
-
 ![uml.png](Imagenes/uml.png)
 
 
