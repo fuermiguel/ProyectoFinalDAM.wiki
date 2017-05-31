@@ -10,6 +10,8 @@ Es un modelo de desarrollo de **código abierto**, núcleo monolítco y para la 
 
 ##  Couchbase
 
+Es un paquete de software de base de datos NoSQL orientada a documentos que está optimizada para aplicaciones interactivas.Estas aplicaciones puden servir a muchos usuarios de manera simultanea mediante la creación, almacenamiento, recuperación, agregación, manipulación y presentación de datos. Para soportar este tipo de necesidades de las aplicaciones, Couchbase Server está diseñado para proporcionar acceso a documentos del tipo (clave, valor) o JSON de fácil escala con baja latencia y alto rendimiento sostenido. Está diseñado para ser agrupado desde una sola máquina hasta despliegues a gran escala que abarcan muchas máquinas. 
+
 ![plataformaCouchbase](Imagenes/couchbase.PNG)
 
 ###  Couhbase Lite
