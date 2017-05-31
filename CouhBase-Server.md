@@ -18,5 +18,6 @@ El Administrador de clústeres es el componente principal que orquesta las opera
 **Item**: El elemento es la unidad básica de datos en un servidor Couchbase. Un elemento es un par clave-valor en el que cada valor almacenado se identifica mediante una clave única dentro del bucket.
 
 Esto es diferente de las bases de datos relacionales que almacenan datos en bases de datos agrupadas por tablas. Las tablas tienen un esquema estricto (conjunto de columnas) y los datos se almacenan en filas en tablas.
-Los valores para un elemento pueden ser cualquier cosa, desde un solo bit, a una medición decimal, a documentos JSON. Almacenar datos como un documento JSON permite que el servidor Couchbase proporcione funciones extendidas como indexación y consulta. Los elementos también se denominan documentos, objetos o pares clave-valor.
+
+Los valores para un item pueden ser cualquier cosa, desde un solo bit, a una medición decimal, a documentos JSON. Almacenar datos como un documento JSON permite que el servidor Couchbase proporcione funciones extendidas como indexación y consulta. Los elementos también se denominan documentos, objetos o pares clave-valor.
 
