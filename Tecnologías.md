@@ -43,6 +43,8 @@ Couchbase Server es una base de datos NoSQL, que se ha convertido en el estánda
 
 [Express](http://expressjs.com/es/) es una infraestructura de aplicaciones web Node.js mínima y flexible que proporciona un conjunto sólido de características para las aplicaciones web y móviles. 
 
+Licencia MIT
+
 ##  Jade
 
 [Jade](https://www.npmjs.com/package/jade) es un motor de plantillas de alto rendimiento fuertemente influenciado por Haml y implementado con JavaScript para node y navegadores.
