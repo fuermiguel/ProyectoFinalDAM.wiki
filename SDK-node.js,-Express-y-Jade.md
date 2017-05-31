@@ -102,7 +102,7 @@ Middleware es un software que asiste a una aplicación para interactuar o comuni
 Está compuesto por:
 
 -  Direccionamientos
--  Funciones Middleware
+-  Funciones [middleware](http://expressjs.com/es/guide/writing-middleware.html)
 
 Funciones middleware, son funciones que tienen acceso a:
 
@@ -126,8 +126,6 @@ Tipos de funciones middleware:
 -  Manejo de errores
 -  Incorporado
 -  Terceros
-
-[funciones middleware.](http://expressjs.com/es/guide/writing-middleware.html)
 
 ##  Jade
 
