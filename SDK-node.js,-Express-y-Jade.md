@@ -55,7 +55,7 @@ Para que me funcionase tuve que ejecutar primero ```npm install -g windows-build
 
 ##  Configuración del proyecto
 
-Debemos configurar el directorio de diseño y **<em>agregar algunas vistas en el servidor</em>** antes de poder emèzar a trabajar con el SDK de Node.js y el propio express jade.
+Debemos configurar el directorio de diseño y **<em>agregar algunas vistas en el servidor</em>** antes de poder empezar a trabajar con el SDK de Node.js y el propio express jade.
 
 ##  Creando el esqueleto del directorio de proyecto
 
