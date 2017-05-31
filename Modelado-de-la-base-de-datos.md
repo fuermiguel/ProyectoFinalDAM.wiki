@@ -14,7 +14,7 @@ Tenemos un **Cliente** con sus atributos que puede contratar uno o más proyecto
 
 ##  De tablas a JSON
 
-En Couchbase Mobile se almacenan los datose en documentos y no en tablas y filas. Un Documento es un objeto [JSON](https://es.wikipedia.org/wiki/JSON) que contiene un número de pares Keyvalue. Esto significa que puede tomar las formas validas pra JSON.
+En Couchbase Mobile se almacenan los datose en documentos y no en tablas y filas. Un Documento es un objeto [JSON](https://es.wikipedia.org/wiki/JSON) que contiene un número de pares Keyvalue. Esto significa que puede tomar las formas validas para JSON.
 
 Mostramos en el recuadro un ejemplo de formato JSON:
 
