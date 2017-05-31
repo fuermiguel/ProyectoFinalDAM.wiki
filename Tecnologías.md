@@ -37,6 +37,8 @@ Couchbase Server es una base de datos NoSQL, que se ha convertido en el estánda
 
 [Node.js](https://nodejs.org/es/)es un entorno de ejecución para JavaScript construido con el motor de JavaScript V8 de Chrome. Node.js usa un modelo de operaciones E/S sin bloqueo y orientado a eventos, que lo hace liviano y eficiente. El ecosistema de paquetes de Node.js, [npm](https://www.npmjs.com/), es el ecosistema mas grande de librerías de código abierto en el mundo.
 
+[Licencia MIT](https://es.wikipedia.org/wiki/Licencia_MIT)
+
 ##  Express
 
 [Express](http://expressjs.com/es/) es una infraestructura de aplicaciones web Node.js mínima y flexible que proporciona un conjunto sólido de características para las aplicaciones web y móviles. 
